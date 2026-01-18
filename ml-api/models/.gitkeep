@@ -1,0 +1,2 @@
+# This directory stores trained ML models
+# Run train_model.py to generate model.pkl, label_encoders.pkl, and feature_cols.pkl
